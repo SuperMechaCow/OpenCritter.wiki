@@ -4,11 +4,12 @@ OpenCritters each have a "heart" with a set number of beats. The speed at which 
 ## Stats, Traits and BioSpecs
 Stats are temporary measurements of a critter's health. These include Hunger, Happiness, and Boredom. The lower the Stat, the more likely the critter is to cry for attention or become sick.
 
-Traits affect how quickly/slowly each Stat drains. **Ath**leticism affects Hunger, **Int**elligence affects Happiness, and **Dis**cipline affects Boredom. Each trait also affects other one other aspect of the game.
+Traits affect how quickly/slowly each Stat drains. **Ath**leticism affects Hunger, **Dis**cipline affects Happiness, and **Int**elligence affects Boredom. Each trait also affects other one other aspect of the game.
 
 - Higher Ath reduces the chances of gaining weight from food, and increases the chances of losing weight from games.
-- Higher Int increases the chances that the critter will "discover" a unit of medicine, which can be used for curing sickness and altering critter parameters.
 - Higher Dis reduces the chances that the critter will cry for attention when its stats are not low enough to warrant attention.
+- Higher Int increases the chances that the critter will "discover" a unit of medicine, which can be used for curing sickness and altering critter parameters.
+
 
 Biospecs are info about the critter's body. Weight can fluctuate with food and mini-games. Metabolism is the core parameter of the game's speed. Breed is the breed of the current critter. Each breed has a different bonus that affects the game.
 
