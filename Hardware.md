@@ -8,3 +8,15 @@ The Bill Of Materials, along with links to digikey items, can be found in the so
 DevKit1 is not to be considered a commercial unit for regular play. It is instead solely intended for test-playing, debugging, and development.
 
 ![DevKit1](https://i.imgur.com/vw5WOd3.jpg)
+
+### Features
+* Contains footprints for an ESP8266 circuit, but can use an ESP-01 module instead.
+* Can be configure run OpenCritter from the ESP8266 with the Atmega328p as an IOPU module.
+* Can alternatively be configured to run OpenCritter Lite on the Atmega328p and control the ESP over UART.
+* Breakouts for extra ESP8266 pins (if using custom circuit), and Atmega328p pins.
+* Footprints for Atmega328p clock source.
+* UART headers for the ESP and Atmega circuits.
+* SPI header for Atmega328p circuit.
+* Four i2c bus headers.
+* Built-in ESP-01 programming circuit.
+* Built-in input/output buttons, buzzer, motor header, heart LED, and OLED display.
