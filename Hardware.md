@@ -20,3 +20,7 @@ DevKit1 is not to be considered a commercial unit for regular play. It is instea
 * Four i2c bus headers.
 * Built-in ESP-01 programming circuit.
 * Built-in input/output buttons, buzzer, motor header, heart LED, and OLED display.
+
+### Known issues
+* ***The + and - silk screen symbols are reversed on the UART headers!***
+* The Chip Enable pin must be pulled high by bridging JP3. The pads of this jumper are incredibly fragile and will easily lift.
