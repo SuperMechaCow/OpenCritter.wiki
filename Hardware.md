@@ -6,3 +6,5 @@ DevKit1 was very recently released in a small batch of prototypes. It was design
 The Bill Of Materials, along with links to digikey items, can be found in the source code files.
 
 DevKit1 is not to be considered a commercial unit for regular play. It is instead solely intended for test-playing, debugging, and development.
+
+![DevKit1](https://i.imgur.com/vw5WOd3.jpg)
