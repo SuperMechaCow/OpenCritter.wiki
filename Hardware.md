@@ -24,3 +24,9 @@ DevKit1 is not to be considered a commercial unit for regular play. It is instea
 ### Known issues
 * ***The + and - silk screen symbols are reversed on the UART headers!***
 * The Chip Enable pin must be pulled high by bridging JP3. The pads of this jumper are incredibly fragile and will easily lift.
+
+### Features planned for next DevKit
+* Built-in Serial-to-USB.
+* Built-in LiPo Battery charging circuit with regulator.
+* Built-in battery charge meter.
+* Attiny-based IOPU.
