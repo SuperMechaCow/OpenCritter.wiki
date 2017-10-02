@@ -8,7 +8,7 @@ Snip the leads of the tactile switches in half, and fold the remaining under the
 
 Power on the device and test!
 
-![](https://imgur.com/PbVw06d)
+![](https://imgur.com/PbVw06d.jpg)
 
 ## Power Switch Mod [DevKit1]
 Due to humans doing human things, a footprint was never placed for a power switch on DevKit1. This caused DevKit1s to be shipped with a simple Male-Female pair of jumpers to cut or provide power from the battery.
@@ -17,4 +17,4 @@ You can cut the connector off each jumper and solder each jumper wire to a commo
 
 Flipping the switch should now power the device on and off!
 
-![](https://imgur.com/rrt4Nxa)
+![](https://imgur.com/rrt4Nxa.jpg)
