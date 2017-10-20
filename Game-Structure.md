@@ -44,6 +44,14 @@ There are six life stages in a critter's life. Egg, baby, teenager, adult, senio
 ## Sickness
 A critter with low health can become sick, and eventually die. Each critter has a "sickness threshold" determined by its weight and lifestage. If the critter's Health bar is below the threshold, there's a chance that it can get sick. The sickness threshold raises with each poop in the critter's play area that is not cleaned up. When the critter gets sick, it adds one "stack" of sickness. Each stack again increases the odds of getting sick again, and lowers the critter's metabolism. If the critter gets sick when it already has four stacks, it dies! The Meds item can be used to remove one stack of sickness.
 
+## Food
+
+There are three kinds of food you can feed your critter. They are infinite in supply. While Protein is basic food, Fats and Carbs are "candy" that should be used sparingly.
+
+* Protein - Charges **hun**. Rolls against **Ath** to increase weight.
+* Fats - Greatly charges **hap**. Drains **Dis**. Increases weight. Rolls against **Ath** to increase weight more.
+* Carbs - Greatly charges **bor**. Drains **Int**. Increases weight. Rolls against **Ath** to increase weight more.
+
 ## Items
 Whenever the Energy Bar is full, the critter has a chance of "discovering" and item. These items are added to the critter's pack (inventory) for later use. Some have to be used manually, and some have passive effects.
 * Meds - Active - Consumable - Remove one stack of sickness.
