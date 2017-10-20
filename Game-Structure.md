@@ -24,5 +24,22 @@ As critters hit certain heartbeat goals, they will evolve through the stages of 
 
 Each Breed has varying properties such as base Weight, Trait bonuses, unique effects, etc. that affect how easy or difficult different aspects of the game are.
 
+There are six life stages in a critter's life. Egg, baby, teenager, adult, senior, and ancient (senior and ancient are not yet implemented).
+
+### Breeds
+* Babies
+  * Goob
+  * Wibbur
+  * Xorby
+* Teens
+  * Snek
+  * Shansy
+  * Hwooty
+  * Moops
+  * Flip
+  * Lugerd
+* Adults
+  * Tribbur
+
 ## Sickness
 A critter with low health can become sick, and eventually die. Each critter has a "sickness threshold" determined by its weight and lifestage. If the critter's Health bar is below the threshold, there's a chance that it can get sick. The sickness threshold raises with each poop in the critter's play area that is not cleaned up. When the critter gets sick, it adds one "stack" of sickness. Each stack again increases the odds of getting sick again, and lowers the critter's metabolism. If the critter gets sick when it already has four stacks, it dies! The Meds item can be used to remove one stack of sickness.
